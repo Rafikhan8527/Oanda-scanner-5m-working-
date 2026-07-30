@@ -34,6 +34,7 @@ from providers import CTraderProvider
 from state import IndicatorState
 from telegram import send_signal, send_heartbeat
 from utils import setup_logging
+from telegram_bot import TelegramBot, update_last_candle, update_last_signal  # <-- ADDED
 
 
 logger = logging.getLogger(__name__)
@@ -234,11 +235,17 @@ async def _event_loop(
             # Await the next closed candle (blocks until ready).
             candle = await provider.get_next_closed_candle()
 
+            # Store for Telegram commands
+            update_last_candle(candle)  # <-- ADDED
+
             # Run the detection engine.
             detected_signal = process_candle(state, candle, config)
 
             # Send Telegram notification if a pattern was detected.
             if detected_signal is not None:
+                # Store for Telegram commands
+                update_last_signal(detected_signal)  # <-- ADDED
+
                 # Duplicate protection: check persisted state.
                 if _is_duplicate_signal(config.signal_state_file, detected_signal):
                     logger.info(
@@ -299,6 +306,10 @@ async def async_main() -> None:
 
     # Create heartbeat tracker.
     heartbeat = HeartbeatTracker()
+
+    # Start Telegram bot listener for commands
+    telegram_bot = TelegramBot(config)      # <-- ADDED
+    await telegram_bot.start()               # <-- ADDED
 
     # Create the market data provider.
     provider = CTraderProvider(config)
@@ -373,6 +384,8 @@ async def async_main() -> None:
                 pass
 
     finally:
+        # Stop Telegram bot listener
+        await telegram_bot.stop()              # <-- ADDED
         # Graceful disconnect.
         await provider.disconnect()
         logger.info("Sandwich Pattern Scanner stopped")
