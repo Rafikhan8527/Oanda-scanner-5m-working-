@@ -1,0 +1,253 @@
+2026-07-29 08:57:40 [INFO] __main__: ============================================================
+2026-07-29 08:57:40 [INFO] __main__: Sandwich Pattern Scanner starting...
+2026-07-29 08:57:40 [INFO] __main__: ============================================================
+2026-07-29 08:57:40 [INFO] __main__: Symbol: XAUUSD
+2026-07-29 08:57:40 [INFO] __main__: Interval: 5min (300s)
+2026-07-29 08:57:40 [INFO] __main__: cTrader host: demo.ctraderapi.com:5036
+2026-07-29 08:57:40 [INFO] __main__: Telegram: enabled
+2026-07-29 08:57:40 [INFO] __main__: Pattern: multi_doji=True, max_dojis=4, same_color=False
+2026-07-29 08:57:40 [INFO] providers.ctrader_auth: Loaded tokens from tokens.json (expires_at=1787899475, expired=False)
+2026-07-29 08:57:40 [INFO] providers.ctrader_stream: Connecting to wss://demo.ctraderapi.com:5036
+2026-07-29 08:57:41 [INFO] providers.ctrader_stream: WebSocket connected to wss://demo.ctraderapi.com:5036
+2026-07-29 08:57:41 [INFO] providers.ctrader_stream: Application authenticated
+2026-07-29 08:57:42 [INFO] providers.ctrader_stream: Account 48044859 authenticated
+2026-07-29 08:57:42 [INFO] providers.ctrader_stream: cTrader authentication complete
+2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Resolved symbol 'XAUUSD' → ID 41
+2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Symbol 41 has 2 digits
+2026-07-29 08:57:43 [INFO] providers.ctrader_provider: Symbol XAUUSD (ID=41, digits=2)
+2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Subscribed to spot prices for symbol 41
+2026-07-29 08:57:43 [INFO] providers.ctrader_provider: cTrader provider connected and streaming
+2026-07-29 08:57:43 [INFO] __main__: Warming up with 100 historical candles for XAUUSD (5min)...
+2026-07-29 08:57:44 [INFO] providers.ctrader_stream: Fetched 334 historical trendbars
+2026-07-29 08:57:44 [INFO] providers.ctrader_provider: Warmup: 100 candles. Range: 2026-07-29 10:57:00 → 2026-07-29 15:54:00
+2026-07-29 08:57:44 [INFO] engine: Sandwich Pattern detected: BULL [STANDARD] | XAU/USD | 2026-07-29 11:18:00
+2026-07-29 08:57:44 [INFO] __main__: Historical signal (warmup bar 8/100): BULL at 2026-07-29 11:18:00 -- not sent
+2026-07-29 08:57:44 [INFO] __main__: Warmup complete. Buffer: 6 candles. Last bar: 2026-07-29 15:54:00
+2026-07-29 08:57:44 [INFO] __main__: Entering live event loop for XAUUSD (5min)
+2026-07-29 08:57:44 [WARNING] telegram: Telegram request failed (attempt 1/3): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-07-29 08:57:45 [INFO] telegram: Telegram message sent successfully
+2026-07-29 09:00:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 15:55:00 | O=4009.54000 H=4010.45500 L=4008.23500 C=4010.45500 (391 ticks)
+2026-07-29 09:00:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+15:55 → 16:00 UTC
+20:55 → 21:00 PKT
+
+OHLC
+O  4009.54
+H  4010.45
+L  4008.24
+C  4010.45
+
+Ticks: 391
+
+⏳ Now building:
+16:00 → 16:05 UTC
+══════════════════════════════════════
+2026-07-29 09:05:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:00:00 | O=4010.58000 H=4011.78000 L=4007.56500 C=4009.56000 (781 ticks)
+2026-07-29 09:05:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:00 → 16:05 UTC
+21:00 → 21:05 PKT
+
+OHLC
+O  4010.58
+H  4011.78
+L  4007.57
+C  4009.56
+
+Ticks: 781
+
+⏳ Now building:
+16:05 → 16:10 UTC
+══════════════════════════════════════
+2026-07-29 09:10:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:05:00 | O=4009.51000 H=4015.80000 L=4008.81500 C=4014.66000 (770 ticks)
+2026-07-29 09:10:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:05 → 16:10 UTC
+21:05 → 21:10 PKT
+
+OHLC
+O  4009.51
+H  4015.80
+L  4008.82
+C  4014.66
+
+Ticks: 770
+
+⏳ Now building:
+16:10 → 16:15 UTC
+══════════════════════════════════════
+2026-07-29 09:15:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:10:00 | O=4014.63000 H=4015.82500 L=4009.43500 C=4009.65500 (788 ticks)
+2026-07-29 09:15:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:10 → 16:15 UTC
+21:10 → 21:15 PKT
+
+OHLC
+O  4014.63
+H  4015.82
+L  4009.43
+C  4009.66
+
+Ticks: 788
+
+⏳ Now building:
+16:15 → 16:20 UTC
+══════════════════════════════════════
+2026-07-29 09:20:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:15:00 | O=4009.66500 H=4011.73000 L=4007.84000 C=4011.33500 (743 ticks)
+2026-07-29 09:20:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:15 → 16:20 UTC
+21:15 → 21:20 PKT
+
+OHLC
+O  4009.66
+H  4011.73
+L  4007.84
+C  4011.34
+
+Ticks: 743
+
+⏳ Now building:
+16:20 → 16:25 UTC
+══════════════════════════════════════
+2026-07-29 09:25:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:20:00 | O=4011.35500 H=4017.69000 L=4010.97000 C=4015.07500 (850 ticks)
+2026-07-29 09:25:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:20 → 16:25 UTC
+21:20 → 21:25 PKT
+
+OHLC
+O  4011.36
+H  4017.69
+L  4010.97
+C  4015.07
+
+Ticks: 850
+
+⏳ Now building:
+16:25 → 16:30 UTC
+══════════════════════════════════════
+2026-07-29 09:30:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:25:00 | O=4015.27000 H=4017.19000 L=4014.99500 C=4016.29000 (749 ticks)
+2026-07-29 09:30:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:25 → 16:30 UTC
+21:25 → 21:30 PKT
+
+OHLC
+O  4015.27
+H  4017.19
+L  4014.99
+C  4016.29
+
+Ticks: 749
+
+⏳ Now building:
+16:30 → 16:35 UTC
+══════════════════════════════════════
+2026-07-29 09:35:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:30:00 | O=4016.32500 H=4019.10500 L=4014.89500 C=4017.32000 (807 ticks)
+2026-07-29 09:35:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:30 → 16:35 UTC
+21:30 → 21:35 PKT
+
+OHLC
+O  4016.32
+H  4019.11
+L  4014.89
+C  4017.32
+
+Ticks: 807
+
+⏳ Now building:
+16:35 → 16:40 UTC
+══════════════════════════════════════
+2026-07-29 09:40:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:35:00 | O=4017.05000 H=4018.37500 L=4015.14000 C=4017.03000 (725 ticks)
+2026-07-29 09:40:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:35 → 16:40 UTC
+21:35 → 21:40 PKT
+
+OHLC
+O  4017.05
+H  4018.38
+L  4015.14
+C  4017.03
+
+Ticks: 725
+
+⏳ Now building:
+16:40 → 16:45 UTC
+══════════════════════════════════════
+2026-07-29 09:45:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:40:00 | O=4016.65000 H=4017.88000 L=4015.76000 C=4017.16000 (733 ticks)
+2026-07-29 09:45:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:40 → 16:45 UTC
+21:40 → 21:45 PKT
+
+OHLC
+O  4016.65
+H  4017.88
+L  4015.76
+C  4017.16
+
+Ticks: 733
+
+⏳ Now building:
+16:45 → 16:50 UTC
+══════════════════════════════════════
+2026-07-29 09:50:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:45:00 | O=4017.13000 H=4018.14500 L=4015.15000 C=4018.05000 (774 ticks)
+2026-07-29 09:50:00 [INFO] debug: 
+══════════════════════════════════════
+🟢 5M Candle Closed
+
+Interval:
+16:45 → 16:50 UTC
+21:45 → 21:50 PKT
+
+OHLC
+O  4017.13
+H  4018.14
+L  4015.15
+C  4018.05
+
+Ticks: 774
+
+⏳ Now building:
+16:50 → 16:55 UTC
+══════════════════════════════════════
+2026-07-29 09:52:02 [INFO] providers.ctrader_stream: cTrader WebSocket disconnected
+2026-07-29 09:52:02 [INFO] providers.ctrader_provider: cTrader provider disconnected
+2026-07-29 09:52:02 [INFO] __main__: Sandwich Pattern Scanner stopped
+2026-07-29 09:52:02 [INFO] __main__: Event loop cancelled — shutting down
+2026-07-29 09:52:02 [INFO] __main__: Shutdown requested — exiting gracefully

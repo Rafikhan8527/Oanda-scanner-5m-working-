@@ -30,7 +30,7 @@ from datetime import datetime, timezone
 from config import AppConfig, load_config
 from engine import process_candle
 from models import Signal
-from providers import CTraderProvider
+from providers import TradingViewProvider
 from state import IndicatorState
 from telegram import send_signal, send_heartbeat
 from utils import setup_logging
@@ -147,7 +147,7 @@ class HeartbeatTracker:
 
 
 async def _warmup(
-    provider: CTraderProvider,
+    provider: TradingViewProvider,
     config: AppConfig,
     state: IndicatorState,
 ) -> None:
@@ -160,7 +160,7 @@ async def _warmup(
     logger.info(
         "Warming up with %d historical candles for %s (%s)...",
         config.warmup_candles,
-        config.ctrader.symbol,
+        config.ticker,
         config.interval,
     )
 
@@ -193,7 +193,7 @@ async def _warmup(
 
 
 async def _event_loop(
-    provider: CTraderProvider,
+    provider: TradingViewProvider,
     config: AppConfig,
     state: IndicatorState,
     heartbeat: HeartbeatTracker,
@@ -207,7 +207,7 @@ async def _event_loop(
     """
     logger.info(
         "Entering live event loop for %s (%s)",
-        config.ctrader.symbol,
+        config.ticker,
         config.interval,
     )
 
@@ -288,9 +288,9 @@ async def async_main() -> None:
     # Load configuration.
     config = load_config()
 
-    logger.info("Symbol: %s", config.ctrader.symbol)
+    logger.info("Symbol: %s", config.ticker)
     logger.info("Interval: %s (%ds)", config.interval, config.interval_seconds)
-    logger.info("cTrader host: %s:%d", config.ctrader.host, config.ctrader.port)
+    logger.info("Provider: TradingView (tvkit)")
     logger.info("Telegram: %s", "enabled" if config.telegram.enabled else "disabled")
     logger.info(
         "Pattern: multi_doji=%s, max_dojis=%d, same_color=%s",
@@ -312,7 +312,7 @@ async def async_main() -> None:
     await telegram_bot.start()               # <-- ADDED
 
     # Create the market data provider.
-    provider = CTraderProvider(config)
+    provider = TradingViewProvider(config)
 
     # Register graceful shutdown.
     shutdown_event = asyncio.Event()
@@ -330,7 +330,7 @@ async def async_main() -> None:
             # KeyboardInterrupt will still work via CancelledError.
             pass
 
-    # Connect to cTrader.
+    # Connect to TradingView.
     retry_delay = 5
     while not shutdown_event.is_set():
         try:

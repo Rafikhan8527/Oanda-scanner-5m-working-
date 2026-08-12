@@ -1,253 +1,609 @@
-2026-07-29 08:57:40 [INFO] __main__: ============================================================
-2026-07-29 08:57:40 [INFO] __main__: Sandwich Pattern Scanner starting...
-2026-07-29 08:57:40 [INFO] __main__: ============================================================
-2026-07-29 08:57:40 [INFO] __main__: Symbol: XAUUSD
-2026-07-29 08:57:40 [INFO] __main__: Interval: 5min (300s)
-2026-07-29 08:57:40 [INFO] __main__: cTrader host: demo.ctraderapi.com:5036
-2026-07-29 08:57:40 [INFO] __main__: Telegram: enabled
-2026-07-29 08:57:40 [INFO] __main__: Pattern: multi_doji=True, max_dojis=4, same_color=False
-2026-07-29 08:57:40 [INFO] providers.ctrader_auth: Loaded tokens from tokens.json (expires_at=1787899475, expired=False)
-2026-07-29 08:57:40 [INFO] providers.ctrader_stream: Connecting to wss://demo.ctraderapi.com:5036
-2026-07-29 08:57:41 [INFO] providers.ctrader_stream: WebSocket connected to wss://demo.ctraderapi.com:5036
-2026-07-29 08:57:41 [INFO] providers.ctrader_stream: Application authenticated
-2026-07-29 08:57:42 [INFO] providers.ctrader_stream: Account 48044859 authenticated
-2026-07-29 08:57:42 [INFO] providers.ctrader_stream: cTrader authentication complete
-2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Resolved symbol 'XAUUSD' → ID 41
-2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Symbol 41 has 2 digits
-2026-07-29 08:57:43 [INFO] providers.ctrader_provider: Symbol XAUUSD (ID=41, digits=2)
-2026-07-29 08:57:43 [INFO] providers.ctrader_stream: Subscribed to spot prices for symbol 41
-2026-07-29 08:57:43 [INFO] providers.ctrader_provider: cTrader provider connected and streaming
-2026-07-29 08:57:43 [INFO] __main__: Warming up with 100 historical candles for XAUUSD (5min)...
-2026-07-29 08:57:44 [INFO] providers.ctrader_stream: Fetched 334 historical trendbars
-2026-07-29 08:57:44 [INFO] providers.ctrader_provider: Warmup: 100 candles. Range: 2026-07-29 10:57:00 → 2026-07-29 15:54:00
-2026-07-29 08:57:44 [INFO] engine: Sandwich Pattern detected: BULL [STANDARD] | XAU/USD | 2026-07-29 11:18:00
-2026-07-29 08:57:44 [INFO] __main__: Historical signal (warmup bar 8/100): BULL at 2026-07-29 11:18:00 -- not sent
-2026-07-29 08:57:44 [INFO] __main__: Warmup complete. Buffer: 6 candles. Last bar: 2026-07-29 15:54:00
-2026-07-29 08:57:44 [INFO] __main__: Entering live event loop for XAUUSD (5min)
-2026-07-29 08:57:44 [WARNING] telegram: Telegram request failed (attempt 1/3): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
-2026-07-29 08:57:45 [INFO] telegram: Telegram message sent successfully
-2026-07-29 09:00:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 15:55:00 | O=4009.54000 H=4010.45500 L=4008.23500 C=4010.45500 (391 ticks)
-2026-07-29 09:00:00 [INFO] debug: 
+2026-08-12 01:24:42 [INFO] __main__: ============================================================
+2026-08-12 01:24:42 [INFO] __main__: Sandwich Pattern Scanner starting...
+2026-08-12 01:24:42 [INFO] __main__: ============================================================
+2026-08-12 01:24:42 [INFO] __main__: Symbol: BTC/USD
+2026-08-12 01:24:42 [INFO] __main__: Interval: 5min (300s)
+2026-08-12 01:24:42 [INFO] __main__: Provider: TradingView (tvkit)
+2026-08-12 01:24:42 [INFO] __main__: Telegram: enabled
+2026-08-12 01:24:42 [INFO] __main__: Pattern: multi_doji=True, max_dojis=4, same_color=False
+2026-08-12 01:24:42 [INFO] telegram_bot: Telegram bot listener started
+2026-08-12 01:24:42 [INFO] providers.tradingview_provider: Connecting to TradingView — symbol=BITSTAMP:BTCUSD, interval=5
+2026-08-12 01:24:42 [INFO] providers.tradingview_provider: TradingView provider connected and streaming
+2026-08-12 01:24:42 [INFO] __main__: Warming up with 100 historical candles for BTC/USD (5min)...
+2026-08-12 01:24:42 [INFO] providers.tradingview_provider: Fetching 100 historical candles for BITSTAMP:BTCUSD (interval=5)...
+2026-08-12 01:24:43 [INFO] providers.tradingview_provider: Starting TradingView stream (attempt #1) for BITSTAMP:BTCUSD...
+2026-08-12 01:24:45 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/BITSTAMP:BTCUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 01:24:45 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 01:24:45 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/BITSTAMP:BTCUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 01:24:45 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 01:24:46 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 01:24:46 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 01:24:46 [INFO] tvkit.api.chart.ohlcv: Received 100 historical OHLCV bars
+2026-08-12 01:24:46 [INFO] tvkit.api.chart.ohlcv: Successfully fetched 100 historical OHLCV bars for BITSTAMP:BTCUSD
+2026-08-12 01:24:47 [INFO] providers.tradingview_provider: Historical data: newest bar is 2026-08-12 08:20:00 (4.8 minutes ago)
+2026-08-12 01:24:47 [INFO] providers.tradingview_provider: Warmup: 99 candles. Range: 2026-08-12 00:05:00 → 2026-08-12 08:15:00
+2026-08-12 01:24:47 [INFO] engine: Sandwich Pattern detected: BULL [STANDARD] | BTC/USD | 2026-08-12 00:20:00
+2026-08-12 01:24:47 [INFO] __main__: Historical signal (warmup bar 4/99): BULL at 2026-08-12 00:20:00 -- not sent
+2026-08-12 01:24:47 [INFO] __main__: Warmup complete. Buffer: 6 candles. Last bar: 2026-08-12 08:15:00
+2026-08-12 01:24:47 [INFO] __main__: Entering live event loop for BTC/USD (5min)
+2026-08-12 01:24:47 [INFO] providers.tradingview_provider: 📦 Received 0 initial bars from timescale_update (skipping for real-time detection)
+2026-08-12 01:24:47 [WARNING] telegram: Telegram request failed (attempt 1/3): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-08-12 01:24:48 [INFO] telegram: Telegram message sent successfully
+2026-08-12 01:24:52 [INFO] providers.tradingview_provider: 📊 du bar #1: 08:20:00 UTC  O=63749.19 C=63766.03  (age=292s, gap=4.8s)
+2026-08-12 01:25:03 [INFO] providers.tradingview_provider: 📊 du bar #2: 08:20:00 UTC  O=63749.19 C=63766.03  (age=304s, gap=11.8s)
+2026-08-12 01:25:03 [INFO] providers.tradingview_provider: 📦 Received 1 initial bars from timescale_update (skipping for real-time detection)
+2026-08-12 01:25:03 [INFO] providers.tradingview_provider: 🔄 Seeded tracker with bar at 08:25:00 UTC — waiting for first real-time du update...
+2026-08-12 01:25:08 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:25:12 [INFO] providers.tradingview_provider: 📊 du bar #3: 08:25:00 UTC  O=63766.02 C=63766.03  (age=12s, gap=8.4s)
+2026-08-12 01:25:26 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~4
+2026-08-12 01:25:26 [INFO] providers.tradingview_provider: 📊 du bar #4: 08:25:00 UTC  O=63766.02 C=63766.02  (age=27s, gap=14.5s)
+2026-08-12 01:25:41 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:25:41 [INFO] providers.tradingview_provider: 📊 du bar #5: 08:25:00 UTC  O=63766.02 C=63766.02  (age=41s, gap=14.6s)
+2026-08-12 01:25:47 [INFO] providers.tradingview_provider: 📊 du bar #6: 08:25:00 UTC  O=63766.02 C=63766.03  (age=48s, gap=6.2s)
+2026-08-12 01:25:53 [INFO] providers.tradingview_provider: 📊 du bar #7: 08:25:00 UTC  O=63766.02 C=63766.02  (age=54s, gap=6.1s)
+2026-08-12 01:26:02 [INFO] providers.tradingview_provider: 📊 du bar #8: 08:25:00 UTC  O=63766.02 C=63761.17  (age=62s, gap=8.7s)
+2026-08-12 01:26:02 [INFO] providers.tradingview_provider: 📊 du bar #9: 08:25:00 UTC  O=63766.02 C=63761.16  (age=62s, gap=0.0s)
+2026-08-12 01:26:08 [INFO] providers.tradingview_provider: 📊 du bar #10: 08:25:00 UTC  O=63766.02 C=63761.16  (age=68s, gap=5.9s)
+2026-08-12 01:26:17 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 01:26:23 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:26:50 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 01:26:56 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:27:01 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:27:23 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:27:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:27:35 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:28:01 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:28:09 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:28:14 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:28:30 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:29:14 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 01:29:21 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:29:27 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:30:02 [INFO] providers.tradingview_provider: 📦 Received 1 initial bars from timescale_update (skipping for real-time detection)
+2026-08-12 01:30:02 [INFO] providers.tradingview_provider: 🔄 Seeded tracker with bar at 08:30:00 UTC — waiting for first real-time du update...
+2026-08-12 01:30:21 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 01:30:26 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:30:31 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:30:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:31:08 [INFO] providers.tradingview_provider: 📊 du bar #50: 08:30:00 UTC  O=63760.40 C=63731.71  (age=68s, gap=6.1s)
+2026-08-12 01:31:10 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:31:55 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 01:32:00 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:32:15 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:32:20 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:32:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:32:46 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~48
+2026-08-12 01:32:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:33:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:33:42 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 01:33:47 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:33:52 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:34:13 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:34:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:34:40 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:34:51 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:34:57 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 01:35:01 [INFO] providers.tradingview_provider: 📦 Received 1 initial bars from timescale_update (skipping for real-time detection)
+2026-08-12 01:35:01 [INFO] providers.tradingview_provider: 🔄 Seeded tracker with bar at 08:35:00 UTC — waiting for first real-time du update...
+2026-08-12 01:35:02 [INFO] providers.tradingview_provider: Stream loop cancelled — shutting down
+2026-08-12 01:35:02 [INFO] providers.tradingview_provider: TradingView provider disconnected
+2026-08-12 01:35:02 [INFO] __main__: Sandwich Pattern Scanner stopped
+2026-08-12 01:35:02 [INFO] __main__: Event loop cancelled — shutting down
+2026-08-12 01:35:02 [INFO] __main__: Shutdown requested — exiting gracefully
+2026-08-12 02:45:03 [INFO] __main__: ============================================================
+2026-08-12 02:45:03 [INFO] __main__: Sandwich Pattern Scanner starting...
+2026-08-12 02:45:03 [INFO] __main__: ============================================================
+2026-08-12 02:45:03 [INFO] __main__: Symbol: BTC/USD
+2026-08-12 02:45:03 [INFO] __main__: Interval: 5min (300s)
+2026-08-12 02:45:03 [INFO] __main__: Provider: TradingView (tvkit)
+2026-08-12 02:45:03 [INFO] __main__: Telegram: enabled
+2026-08-12 02:45:03 [INFO] __main__: Pattern: multi_doji=True, max_dojis=4, same_color=False
+2026-08-12 02:45:03 [INFO] telegram_bot: Telegram bot listener started
+2026-08-12 02:45:03 [INFO] providers.tradingview_provider: Connecting to TradingView — symbol=BITSTAMP:BTCUSD, interval=5
+2026-08-12 02:45:03 [INFO] providers.tradingview_provider: TradingView provider connected and streaming
+2026-08-12 02:45:03 [INFO] __main__: Warming up with 100 historical candles for BTC/USD (5min)...
+2026-08-12 02:45:03 [INFO] providers.tradingview_provider: Fetching 100 historical candles for BITSTAMP:BTCUSD (interval=5)...
+2026-08-12 02:45:03 [INFO] providers.tradingview_provider: Starting TradingView stream (attempt #1) for BITSTAMP:BTCUSD...
+2026-08-12 02:45:04 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/BITSTAMP:BTCUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 02:45:04 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 02:45:04 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/BITSTAMP:BTCUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 02:45:04 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 02:45:05 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 02:45:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:06 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider:    seed: 09:45:00 UTC  O=63979.84 C=63979.84  (age=7s)
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 09:45:00 UTC
+2026-08-12 02:45:07 [INFO] tvkit.api.chart.ohlcv: Received 100 historical OHLCV bars
+2026-08-12 02:45:07 [INFO] tvkit.api.chart.ohlcv: Successfully fetched 100 historical OHLCV bars for BITSTAMP:BTCUSD
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider: Historical data: newest bar is 2026-08-12 09:45:00 (0.1 minutes ago)
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider: Warmup: 99 candles. Range: 2026-08-12 01:30:00 → 2026-08-12 09:40:00
+2026-08-12 02:45:07 [INFO] __main__: Warmup complete. Buffer: 6 candles. Last bar: 2026-08-12 09:40:00
+2026-08-12 02:45:07 [INFO] __main__: Entering live event loop for BTC/USD (5min)
+2026-08-12 02:45:07 [INFO] providers.tradingview_provider: 📊 du bar #1: 09:45:00 UTC  O=63979.84 C=63979.85  (age=7s, gap=3.8s  closes=09:50:00 UTC)
+2026-08-12 02:45:08 [INFO] telegram: Telegram message sent successfully
+2026-08-12 02:45:11 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:15 [INFO] providers.tradingview_provider: 📊 du bar #2: 09:45:00 UTC  O=63979.84 C=63979.85  (age=16s, gap=8.5s  closes=09:50:00 UTC)
+2026-08-12 02:45:16 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:21 [INFO] providers.tradingview_provider: 📊 du bar #3: 09:45:00 UTC  O=63979.84 C=63979.84  (age=21s, gap=5.5s  closes=09:50:00 UTC)
+2026-08-12 02:45:22 [INFO] providers.tradingview_provider: 📊 du bar #4: 09:45:00 UTC  O=63979.84 C=63979.84  (age=23s, gap=1.2s  closes=09:50:00 UTC)
+2026-08-12 02:45:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:29 [INFO] providers.tradingview_provider: 📊 du bar #5: 09:45:00 UTC  O=63979.84 C=63979.85  (age=30s, gap=7.3s  closes=09:50:00 UTC)
+2026-08-12 02:45:33 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:37 [INFO] providers.tradingview_provider: 📊 du bar #6: 09:45:00 UTC  O=63979.84 C=63979.85  (age=37s, gap=7.4s  closes=09:50:00 UTC)
+2026-08-12 02:45:38 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:43 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:46 [INFO] providers.tradingview_provider: 📊 du bar #7: 09:45:00 UTC  O=63979.84 C=63979.85  (age=46s, gap=9.2s  closes=09:50:00 UTC)
+2026-08-12 02:45:48 [INFO] providers.tradingview_provider: 📊 du bar #8: 09:45:00 UTC  O=63979.84 C=63979.85  (age=48s, gap=1.8s  closes=09:50:00 UTC)
+2026-08-12 02:45:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:45:56 [INFO] providers.tradingview_provider: 📊 du bar #9: 09:45:00 UTC  O=63979.84 C=63979.84  (age=57s, gap=8.5s  closes=09:50:00 UTC)
+2026-08-12 02:46:00 [INFO] providers.tradingview_provider: 📊 du bar #10: 09:45:00 UTC  O=63979.84 C=63979.84  (age=61s, gap=3.7s  closes=09:50:00 UTC)
+2026-08-12 02:46:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:46:33 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:46:56 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~11
+2026-08-12 02:46:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:47:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:47:32 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:47:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:48:25 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:48:30 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:48:56 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:49:02 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:49:10 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:49:36 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:50:02 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 02:50:02 [INFO] providers.tradingview_provider:    seed: 09:50:00 UTC  O=64001.45 C=64001.45  (age=2s)
+2026-08-12 02:50:02 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 09:45:00 UTC → new: 09:50:00 UTC
+2026-08-12 02:50:02 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-15:55 → 16:00 UTC
-20:55 → 21:00 PKT
+09:45 → 09:50 UTC
+14:45 → 14:50 PKT
 
 OHLC
-O  4009.54
-H  4010.45
-L  4008.24
-C  4010.45
+O  63979.84
+H  64006.47
+L  63979.84
+C  64001.46
 
-Ticks: 391
+Ticks: 0
 
 ⏳ Now building:
-16:00 → 16:05 UTC
+09:50 → 09:55 UTC
 ══════════════════════════════════════
-2026-07-29 09:05:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:00:00 | O=4010.58000 H=4011.78000 L=4007.56500 C=4009.56000 (781 ticks)
-2026-07-29 09:05:00 [INFO] debug: 
+2026-08-12 02:50:02 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 09:50:00 UTC
+2026-08-12 02:50:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:50:23 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:50:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:50:29 [INFO] providers.tradingview_provider: 📊 du bar #50: 09:50:00 UTC  O=64001.45 C=64041.32  (age=29s, gap=3.9s  closes=09:55:00 UTC)
+2026-08-12 02:50:37 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:50:42 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:51:17 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:51:22 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:51:57 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 02:52:19 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:52:35 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:52:41 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:53:17 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:53:44 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:53:56 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:54:22 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:54:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:55:03 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 02:55:03 [INFO] providers.tradingview_provider:    seed: 09:55:00 UTC  O=63995.49 C=63995.49  (age=4s)
+2026-08-12 02:55:03 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 09:50:00 UTC → new: 09:55:00 UTC
+2026-08-12 02:55:03 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:00 → 16:05 UTC
-21:00 → 21:05 PKT
+09:50 → 09:55 UTC
+14:50 → 14:55 PKT
 
 OHLC
-O  4010.58
-H  4011.78
-L  4007.57
-C  4009.56
+O  64001.45
+H  64041.32
+L  63969.42
+C  63995.50
 
-Ticks: 781
+Ticks: 0
 
 ⏳ Now building:
-16:05 → 16:10 UTC
+09:55 → 10:00 UTC
 ══════════════════════════════════════
-2026-07-29 09:10:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:05:00 | O=4009.51000 H=4015.80000 L=4008.81500 C=4014.66000 (770 ticks)
-2026-07-29 09:10:00 [INFO] debug: 
+2026-08-12 02:55:03 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 09:55:00 UTC
+2026-08-12 02:55:32 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:55:44 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:55:50 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:55:59 [INFO] providers.tradingview_provider: 📊 du bar #100: 09:55:00 UTC  O=63995.49 C=63996.94  (age=59s, gap=6.6s  closes=10:00:00 UTC)
+2026-08-12 02:56:40 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 02:57:12 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 02:57:17 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:57:50 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:58:02 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:58:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:58:54 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:59:21 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 02:59:26 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 02:59:53 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:00:00 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:00:02 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:00:02 [INFO] providers.tradingview_provider:    seed: 10:00:00 UTC  O=64043.67 C=64043.67  (age=3s)
+2026-08-12 03:00:02 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 09:55:00 UTC → new: 10:00:00 UTC
+2026-08-12 03:00:02 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:05 → 16:10 UTC
-21:05 → 21:10 PKT
+09:55 → 10:00 UTC
+14:55 → 15:00 PKT
 
 OHLC
-O  4009.51
-H  4015.80
-L  4008.82
-C  4014.66
+O  63995.49
+H  64043.67
+L  63995.49
+C  64043.67
 
-Ticks: 770
+Ticks: 0
 
 ⏳ Now building:
-16:10 → 16:15 UTC
+10:00 → 10:05 UTC
 ══════════════════════════════════════
-2026-07-29 09:15:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:10:00 | O=4014.63000 H=4015.82500 L=4009.43500 C=4009.65500 (788 ticks)
-2026-07-29 09:15:00 [INFO] debug: 
+2026-08-12 03:00:02 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:00:00 UTC
+2026-08-12 03:00:28 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:00:36 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:00:43 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:01:12 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:01:18 [INFO] providers.tradingview_provider: 📊 du bar #150: 10:00:00 UTC  O=64043.67 C=64065.87  (age=79s, gap=5.4s  closes=10:05:00 UTC)
+2026-08-12 03:01:20 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:01:27 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:01:40 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:02:20 [ERROR] telegram_bot: Telegram polling error: 
+2026-08-12 03:02:32 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:02:39 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:02:44 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:03:12 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:03:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:03:44 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:03:53 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:04:27 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:04:57 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~119
+2026-08-12 03:05:00 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:05:02 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:05:02 [INFO] providers.tradingview_provider:    seed: 10:05:00 UTC  O=64080.08 C=64080.08  (age=2s)
+2026-08-12 03:05:02 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:00:00 UTC → new: 10:05:00 UTC
+2026-08-12 03:05:02 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:10 → 16:15 UTC
-21:10 → 21:15 PKT
+10:00 → 10:05 UTC
+15:00 → 15:05 PKT
 
 OHLC
-O  4014.63
-H  4015.82
-L  4009.43
-C  4009.66
+O  64043.67
+H  64153.86
+L  64043.66
+C  64080.09
 
-Ticks: 788
+Ticks: 0
 
 ⏳ Now building:
-16:15 → 16:20 UTC
+10:05 → 10:10 UTC
 ══════════════════════════════════════
-2026-07-29 09:20:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:15:00 | O=4009.66500 H=4011.73000 L=4007.84000 C=4011.33500 (743 ticks)
-2026-07-29 09:20:00 [INFO] debug: 
+2026-08-12 03:05:02 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:05:00 UTC
+2026-08-12 03:05:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:05:37 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~123
+2026-08-12 03:05:38 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:05:47 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:05:53 [INFO] providers.tradingview_provider: 📊 du bar #200: 10:05:00 UTC  O=64080.08 C=64066.75  (age=54s, gap=5.7s  closes=10:10:00 UTC)
+2026-08-12 03:05:53 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:06:20 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:06:25 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:06:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:07:19 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:07:52 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:07:57 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:08:05 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:08:40 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:08:45 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:09:32 [ERROR] telegram_bot: Telegram polling error: 
+2026-08-12 03:09:59 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:10:02 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:10:02 [INFO] providers.tradingview_provider:    seed: 10:10:00 UTC  O=64063.77 C=64063.77  (age=3s)
+2026-08-12 03:10:02 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:05:00 UTC → new: 10:10:00 UTC
+2026-08-12 03:10:02 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:15 → 16:20 UTC
-21:15 → 21:20 PKT
+10:05 → 10:10 UTC
+15:05 → 15:10 PKT
 
 OHLC
-O  4009.66
-H  4011.73
-L  4007.84
-C  4011.34
+O  64080.08
+H  64096.86
+L  64062.55
+C  64063.77
 
-Ticks: 743
+Ticks: 0
 
 ⏳ Now building:
-16:20 → 16:25 UTC
+10:10 → 10:15 UTC
 ══════════════════════════════════════
-2026-07-29 09:25:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:20:00 | O=4011.35500 H=4017.69000 L=4010.97000 C=4015.07500 (850 ticks)
-2026-07-29 09:25:00 [INFO] debug: 
+2026-08-12 03:10:02 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:10:00 UTC
+2026-08-12 03:10:27 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:10:34 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:10:41 [INFO] providers.tradingview_provider: 📊 du bar #250: 10:10:00 UTC  O=64063.77 C=64068.56  (age=41s, gap=8.1s  closes=10:15:00 UTC)
+2026-08-12 03:11:02 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:11:37 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:12:23 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:13:06 [ERROR] telegram_bot: Telegram polling error: 
+2026-08-12 03:13:12 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:13:19 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:13:32 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:13:43 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:14:11 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:14:37 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:14:46 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:14:51 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:15:02 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:15:02 [INFO] providers.tradingview_provider:    seed: 10:15:00 UTC  O=64073.16 C=64073.16  (age=3s)
+2026-08-12 03:15:02 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:10:00 UTC → new: 10:15:00 UTC
+2026-08-12 03:15:02 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:20 → 16:25 UTC
-21:20 → 21:25 PKT
+10:10 → 10:15 UTC
+15:10 → 15:15 PKT
 
 OHLC
-O  4011.36
-H  4017.69
-L  4010.97
-C  4015.07
+O  64063.77
+H  64111.96
+L  64056.47
+C  64073.16
 
-Ticks: 850
+Ticks: 0
 
 ⏳ Now building:
-16:25 → 16:30 UTC
+10:15 → 10:20 UTC
 ══════════════════════════════════════
-2026-07-29 09:30:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:25:00 | O=4015.27000 H=4017.19000 L=4014.99500 C=4016.29000 (749 ticks)
-2026-07-29 09:30:00 [INFO] debug: 
+2026-08-12 03:15:02 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:15:00 UTC
+2026-08-12 03:15:26 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:15:32 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:15:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:16:01 [INFO] providers.tradingview_provider: 📊 du bar #300: 10:15:00 UTC  O=64073.16 C=64056.07  (age=61s, gap=1.0s  closes=10:20:00 UTC)
+2026-08-12 03:16:13 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:16:31 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:16:49 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:17:17 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:17:23 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:17:28 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:17:34 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:17:41 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:18:07 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:18:34 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:18:36 [INFO] providers.tradingview_provider: Stream loop cancelled — shutting down
+2026-08-12 03:18:36 [INFO] providers.tradingview_provider: TradingView provider disconnected
+2026-08-12 03:18:36 [INFO] __main__: Sandwich Pattern Scanner stopped
+2026-08-12 03:18:36 [INFO] __main__: Event loop cancelled — shutting down
+2026-08-12 03:18:36 [INFO] __main__: Shutdown requested — exiting gracefully
+2026-08-12 03:22:32 [INFO] __main__: ============================================================
+2026-08-12 03:22:32 [INFO] __main__: Sandwich Pattern Scanner starting...
+2026-08-12 03:22:32 [INFO] __main__: ============================================================
+2026-08-12 03:22:32 [INFO] __main__: Symbol: XAU/USD
+2026-08-12 03:22:32 [INFO] __main__: Interval: 5min (300s)
+2026-08-12 03:22:32 [INFO] __main__: Provider: TradingView (tvkit)
+2026-08-12 03:22:32 [INFO] __main__: Telegram: enabled
+2026-08-12 03:22:32 [INFO] __main__: Pattern: multi_doji=True, max_dojis=4, same_color=False
+2026-08-12 03:22:32 [INFO] telegram_bot: Telegram bot listener started
+2026-08-12 03:22:32 [INFO] providers.tradingview_provider: Connecting to TradingView — symbol=OANDA:XAUUSD, interval=5
+2026-08-12 03:22:32 [INFO] providers.tradingview_provider: TradingView provider connected and streaming
+2026-08-12 03:22:32 [INFO] __main__: Warming up with 100 historical candles for XAU/USD (5min)...
+2026-08-12 03:22:32 [INFO] providers.tradingview_provider: Fetching 100 historical candles for OANDA:XAUUSD (interval=5)...
+2026-08-12 03:22:32 [INFO] providers.tradingview_provider: Starting TradingView stream (attempt #1) for OANDA:XAUUSD...
+2026-08-12 03:22:33 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:22:34 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/OANDA:XAUUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 03:22:34 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 03:22:34 [INFO] httpx: HTTP Request: GET https://www.tradingview.com/symbols/OANDA:XAUUSD "HTTP/1.1 301 Moved Permanently"
+2026-08-12 03:22:34 [INFO] tvkit.api.chart.services.connection_service: Establishing WebSocket connection to wss://data.tradingview.com/socket.io/websocket?from=chart%2F
+2026-08-12 03:22:34 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 03:22:35 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:22:35 [INFO] providers.tradingview_provider:    seed: 10:20:00 UTC  O=4419.56 C=4419.94  (age=155s)
+2026-08-12 03:22:35 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:20:00 UTC
+2026-08-12 03:22:35 [INFO] tvkit.api.chart.services.connection_service: WebSocket connection established successfully
+2026-08-12 03:22:35 [INFO] tvkit.api.chart.ohlcv: Received 100 historical OHLCV bars
+2026-08-12 03:22:35 [INFO] tvkit.api.chart.ohlcv: Successfully fetched 100 historical OHLCV bars for OANDA:XAUUSD
+2026-08-12 03:22:35 [INFO] providers.tradingview_provider: Historical data: newest bar is 2026-08-12 10:20:00 (2.6 minutes ago)
+2026-08-12 03:22:35 [INFO] providers.tradingview_provider: Warmup: 99 candles. Range: 2026-08-12 02:05:00 → 2026-08-12 10:15:00
+2026-08-12 03:22:35 [INFO] engine: Sandwich Pattern detected: BEAR [STANDARD] | XAU/USD | 2026-08-12 03:40:00
+2026-08-12 03:22:35 [INFO] __main__: Historical signal (warmup bar 20/99): BEAR at 2026-08-12 03:40:00 -- not sent
+2026-08-12 03:22:35 [INFO] __main__: Warmup complete. Buffer: 6 candles. Last bar: 2026-08-12 10:15:00
+2026-08-12 03:22:35 [INFO] __main__: Entering live event loop for XAU/USD (5min)
+2026-08-12 03:22:39 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:22:41 [INFO] providers.tradingview_provider: 📊 du bar #1: 10:20:00 UTC  O=4419.56 C=4419.85  (age=161s, gap=8.4s  closes=10:25:00 UTC)
+2026-08-12 03:22:46 [INFO] providers.tradingview_provider: 📊 du bar #2: 10:20:00 UTC  O=4419.56 C=4419.82  (age=167s, gap=5.6s  closes=10:25:00 UTC)
+2026-08-12 03:22:51 [INFO] providers.tradingview_provider: 📊 du bar #3: 10:20:00 UTC  O=4419.56 C=4419.96  (age=172s, gap=4.8s  closes=10:25:00 UTC)
+2026-08-12 03:22:55 [WARNING] telegram: Telegram request failed (attempt 1/3): HTTPSConnectionPool(host='api.telegram.org', port=443): Max retries exceeded with url: /bot8766313400:AAF7c9i2TVV6IQDh12ehlM9cb30xXuBO2gU/sendMessage (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.telegram.org', port=443) at 0x1b5c8929310>, 'Connection to api.telegram.org timed out. (connect timeout=10)'))
+2026-08-12 03:22:56 [WARNING] telegram: Telegram request failed (attempt 2/3): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-08-12 03:22:56 [WARNING] telegram: Telegram request failed (attempt 3/3): ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))
+2026-08-12 03:22:56 [ERROR] telegram: Failed to send Telegram message after 3 attempts
+2026-08-12 03:22:58 [INFO] providers.tradingview_provider: 📊 du bar #4: 10:20:00 UTC  O=4419.56 C=4419.73  (age=178s, gap=6.6s  closes=10:25:00 UTC)
+2026-08-12 03:23:02 [INFO] providers.tradingview_provider: 📊 du bar #5: 10:20:00 UTC  O=4419.56 C=4419.85  (age=183s, gap=4.5s  closes=10:25:00 UTC)
+2026-08-12 03:23:08 [INFO] providers.tradingview_provider: 📊 du bar #6: 10:20:00 UTC  O=4419.56 C=4419.73  (age=188s, gap=5.4s  closes=10:25:00 UTC)
+2026-08-12 03:23:13 [INFO] providers.tradingview_provider: 📊 du bar #7: 10:20:00 UTC  O=4419.56 C=4419.32  (age=193s, gap=5.0s  closes=10:25:00 UTC)
+2026-08-12 03:23:18 [INFO] providers.tradingview_provider: 📊 du bar #8: 10:20:00 UTC  O=4419.56 C=4419.47  (age=199s, gap=5.4s  closes=10:25:00 UTC)
+2026-08-12 03:23:20 [ERROR] telegram_bot: Telegram polling error: 
+2026-08-12 03:23:24 [INFO] providers.tradingview_provider: 📊 du bar #9: 10:20:00 UTC  O=4419.56 C=4419.74  (age=204s, gap=5.7s  closes=10:25:00 UTC)
+2026-08-12 03:23:29 [INFO] providers.tradingview_provider: 📊 du bar #10: 10:20:00 UTC  O=4419.56 C=4419.98  (age=209s, gap=5.0s  closes=10:25:00 UTC)
+2026-08-12 03:23:47 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:23:52 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:24:04 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:24:19 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:25:01 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:25:01 [INFO] providers.tradingview_provider:    seed: 10:25:00 UTC  O=4419.20 C=4419.20  (age=2s)
+2026-08-12 03:25:01 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:20:00 UTC → new: 10:25:00 UTC
+2026-08-12 03:25:01 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:25 → 16:30 UTC
-21:25 → 21:30 PKT
+10:20 → 10:25 UTC
+15:20 → 15:25 PKT
 
 OHLC
-O  4015.27
-H  4017.19
-L  4014.99
-C  4016.29
+O  4419.56
+H  4420.38
+L  4418.80
+C  4419.14
 
-Ticks: 749
+Ticks: 0
 
 ⏳ Now building:
-16:30 → 16:35 UTC
+10:25 → 10:30 UTC
 ══════════════════════════════════════
-2026-07-29 09:35:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:30:00 | O=4016.32500 H=4019.10500 L=4014.89500 C=4017.32000 (807 ticks)
-2026-07-29 09:35:00 [INFO] debug: 
+2026-08-12 03:25:01 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:25:00 UTC
+2026-08-12 03:25:05 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:25:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:26:33 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:26:38 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:26:40 [INFO] providers.tradingview_provider: 📊 du bar #50: 10:25:00 UTC  O=4419.20 C=4420.11  (age=101s, gap=5.0s  closes=10:30:00 UTC)
+2026-08-12 03:27:27 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:27:33 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:27:38 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:28:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:28:11 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:28:37 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:29:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:29:25 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:29:58 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:30:01 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:30:01 [INFO] providers.tradingview_provider:    seed: 10:30:00 UTC  O=4419.63 C=4419.63  (age=2s)
+2026-08-12 03:30:01 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:25:00 UTC → new: 10:30:00 UTC
+2026-08-12 03:30:01 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:30 → 16:35 UTC
-21:30 → 21:35 PKT
+10:25 → 10:30 UTC
+15:25 → 15:30 PKT
 
 OHLC
-O  4016.32
-H  4019.11
-L  4014.89
-C  4017.32
+O  4419.20
+H  4421.02
+L  4418.10
+C  4419.80
 
-Ticks: 807
+Ticks: 0
 
 ⏳ Now building:
-16:35 → 16:40 UTC
+10:30 → 10:35 UTC
 ══════════════════════════════════════
-2026-07-29 09:40:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:35:00 | O=4017.05000 H=4018.37500 L=4015.14000 C=4017.03000 (725 ticks)
-2026-07-29 09:40:00 [INFO] debug: 
+2026-08-12 03:30:01 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:30:00 UTC
+2026-08-12 03:30:25 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:30:30 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:30:55 [INFO] providers.tradingview_provider: 📊 du bar #100: 10:30:00 UTC  O=4419.63 C=4418.59  (age=55s, gap=5.6s  closes=10:35:00 UTC)
+2026-08-12 03:31:00 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:31:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:31:44 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~55
+2026-08-12 03:31:47 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:32:13 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:32:40 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:32:47 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:32:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:33:02 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:33:31 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:33:39 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:34:04 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:34:09 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:34:50 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:34:55 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:34:56 [INFO] providers.tradingview_provider: 📊 du bar #150: 10:30:00 UTC  O=4419.63 C=4417.07  (age=297s, gap=5.6s  closes=10:35:00 UTC)
+2026-08-12 03:35:03 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:35:03 [INFO] providers.tradingview_provider:    seed: 10:35:00 UTC  O=4417.06 C=4417.06  (age=3s)
+2026-08-12 03:35:03 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:30:00 UTC → new: 10:35:00 UTC
+2026-08-12 03:35:03 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:35 → 16:40 UTC
-21:35 → 21:40 PKT
+10:30 → 10:35 UTC
+15:30 → 15:35 PKT
 
 OHLC
-O  4017.05
-H  4018.38
-L  4015.14
-C  4017.03
+O  4419.63
+H  4420.03
+L  4416.94
+C  4417.06
 
-Ticks: 725
+Ticks: 0
 
 ⏳ Now building:
-16:40 → 16:45 UTC
+10:35 → 10:40 UTC
 ══════════════════════════════════════
-2026-07-29 09:45:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:40:00 | O=4016.65000 H=4017.88000 L=4015.76000 C=4017.16000 (733 ticks)
-2026-07-29 09:45:00 [INFO] debug: 
+2026-08-12 03:35:03 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:35:00 UTC
+2026-08-12 03:35:31 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:36:04 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:36:17 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:36:39 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:36:51 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:36:57 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:37:12 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:37:18 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:37:48 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:38:06 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:38:11 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:38:25 [WARNING] tvkit.api.chart.services.connection_service: Failed to parse JSON: ~h~95
+2026-08-12 03:38:58 [ERROR] telegram_bot: Telegram polling error: 
+2026-08-12 03:39:11 [INFO] providers.tradingview_provider: 📊 du bar #200: 10:35:00 UTC  O=4417.06 C=4413.55  (age=252s, gap=5.0s  closes=10:40:00 UTC)
+2026-08-12 03:39:31 [ERROR] telegram_bot: Telegram polling error: [WinError 121] The semaphore timeout period has expired
+2026-08-12 03:39:43 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:39:48 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:39:54 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:40:01 [INFO] providers.tradingview_provider: 📦 timescale_update: 1 bar(s)
+2026-08-12 03:40:01 [INFO] providers.tradingview_provider:    seed: 10:40:00 UTC  O=4413.95 C=4413.95  (age=2s)
+2026-08-12 03:40:01 [INFO] providers.tradingview_provider: ✅ Bar closed (via timescale_update): 10:35:00 UTC → new: 10:40:00 UTC
+2026-08-12 03:40:01 [INFO] debug: 
 ══════════════════════════════════════
 🟢 5M Candle Closed
 
 Interval:
-16:40 → 16:45 UTC
-21:40 → 21:45 PKT
+10:35 → 10:40 UTC
+15:35 → 15:40 PKT
 
 OHLC
-O  4016.65
-H  4017.88
-L  4015.76
-C  4017.16
+O  4417.06
+H  4417.18
+L  4412.89
+C  4413.90
 
-Ticks: 733
-
-⏳ Now building:
-16:45 → 16:50 UTC
-══════════════════════════════════════
-2026-07-29 09:50:00 [INFO] providers.candle_builder: Candle complete: 2026-07-29 16:45:00 | O=4017.13000 H=4018.14500 L=4015.15000 C=4018.05000 (774 ticks)
-2026-07-29 09:50:00 [INFO] debug: 
-══════════════════════════════════════
-🟢 5M Candle Closed
-
-Interval:
-16:45 → 16:50 UTC
-21:45 → 21:50 PKT
-
-OHLC
-O  4017.13
-H  4018.14
-L  4015.15
-C  4018.05
-
-Ticks: 774
+Ticks: 0
 
 ⏳ Now building:
-16:50 → 16:55 UTC
+10:40 → 10:45 UTC
 ══════════════════════════════════════
-2026-07-29 09:52:02 [INFO] providers.ctrader_stream: cTrader WebSocket disconnected
-2026-07-29 09:52:02 [INFO] providers.ctrader_provider: cTrader provider disconnected
-2026-07-29 09:52:02 [INFO] __main__: Sandwich Pattern Scanner stopped
-2026-07-29 09:52:02 [INFO] __main__: Event loop cancelled — shutting down
-2026-07-29 09:52:02 [INFO] __main__: Shutdown requested — exiting gracefully
+2026-08-12 03:40:01 [INFO] providers.tradingview_provider: 🔄 Tracking bar at 10:40:00 UTC
+2026-08-12 03:40:02 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:40:08 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:40:34 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:40:39 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:40:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:41:19 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:41:33 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:41:59 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:42:31 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:42:40 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:42:58 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:43:10 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:43:22 [INFO] providers.tradingview_provider: 📊 du bar #250: 10:40:00 UTC  O=4413.95 C=4414.01  (age=203s, gap=5.5s  closes=10:45:00 UTC)
+2026-08-12 03:43:36 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-08-12 03:43:48 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:43:53 [ERROR] telegram_bot: Telegram polling error: Cannot connect to host api.telegram.org:443 ssl:default [The specified network name is no longer available]
+2026-08-12 03:44:01 [INFO] providers.tradingview_provider: Stream loop cancelled — shutting down
+2026-08-12 03:44:01 [INFO] providers.tradingview_provider: TradingView provider disconnected
+2026-08-12 03:44:01 [INFO] __main__: Sandwich Pattern Scanner stopped
+2026-08-12 03:44:01 [INFO] __main__: Event loop cancelled — shutting down
+2026-08-12 03:44:01 [INFO] __main__: Shutdown requested — exiting gracefully
